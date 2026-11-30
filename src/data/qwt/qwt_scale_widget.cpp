@@ -61,7 +61,7 @@ public:
     {
         bool isEnabled;
         int width;
-        QwtDoubleInterval interval;
+        QwtInterval interval;	// v 5.5.0
         QwtColorMap *colorMap;
     } colorBar;
 };
@@ -951,12 +951,12 @@ int QwtScaleWidget::colorBarWidth() const
     return d_data->colorBar.width;
 }
 
-QwtDoubleInterval QwtScaleWidget::colorBarInterval() const
+QwtInterval QwtScaleWidget::colorBarInterval() const
 {
     return d_data->colorBar.interval;
 }
 
-void QwtScaleWidget::setColorMap(const QwtDoubleInterval &interval,
+void QwtScaleWidget::setColorMap(const QwtInterval &interval,
     const QwtColorMap &colorMap)
 {
     d_data->colorBar.interval = interval;

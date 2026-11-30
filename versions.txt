@@ -1,6 +1,12 @@
 A FAIRE :
 Affichage optionnel des symboles => option dans les panneaux.
 
+Version 5.5.0 : 27/11/26
+===============
+
+Suppression de la dépendance à qwt_compat.h pour Qwt >= 6.2.0.
+
+
 Version 5.4.1 : 05/11/26
 ===============
 
